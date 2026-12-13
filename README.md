@@ -327,4 +327,4 @@ This project is for educational purposes as part of a Java full-stack developmen
 
 ---
 
-> Built with ❤️ using Spring Boot + React
+> Built using Spring Boot + React
